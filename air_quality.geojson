@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-03 16:17:02",
+        "last_updated_thai": "2026-12-03 17:00:45",
         "latest_station_date": "2026-12-03"
     },
     "features": [
@@ -17,8 +17,8 @@
             "properties": {
                 "stationID": "119t",
                 "nameTH": "สวนสาธารณะธารา",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 6.5,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 6.4,
                 "PM25_aqi": 11,
                 "overall_aqi": 11,
                 "stationType": "GROUND"
@@ -36,10 +36,10 @@
             "properties": {
                 "stationID": "02t",
                 "nameTH": "มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 29.0,
-                "PM25_aqi": 66,
-                "overall_aqi": 66,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 28.4,
+                "PM25_aqi": 64,
+                "overall_aqi": 64,
                 "stationType": "GROUND"
             }
         },
@@ -112,10 +112,10 @@
             "properties": {
                 "stationID": "50t",
                 "nameTH": "โรงพยาบาลจุฬาลงกรณ์",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 35.7,
-                "PM25_aqi": 93,
-                "overall_aqi": 93,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 35.2,
+                "PM25_aqi": 91,
+                "overall_aqi": 91,
                 "stationType": "GROUND"
             }
         },
@@ -188,10 +188,10 @@
             "properties": {
                 "stationID": "59t",
                 "nameTH": "กรมประชาสัมพันธ์",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 25.0,
-                "PM25_aqi": 50,
-                "overall_aqi": 50,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 24.5,
+                "PM25_aqi": 49,
+                "overall_aqi": 49,
                 "stationType": "GROUND"
             }
         },
@@ -1689,10 +1689,10 @@
             "properties": {
                 "stationID": "o61",
                 "nameTH": "สนามกีฬาเทศบาลแหลมฉบัง ",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 25.5,
-                "PM25_aqi": 53,
-                "overall_aqi": 53,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 25.1,
+                "PM25_aqi": 51,
+                "overall_aqi": 51,
                 "stationType": "GROUND"
             }
         },
@@ -1841,10 +1841,10 @@
             "properties": {
                 "stationID": "o69",
                 "nameTH": "อ่างเก็บน้ำประปา",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 38.1,
-                "PM25_aqi": 102,
-                "overall_aqi": 102,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 38.5,
+                "PM25_aqi": 103,
+                "overall_aqi": 103,
                 "stationType": "GROUND"
             }
         },
@@ -2069,10 +2069,10 @@
             "properties": {
                 "stationID": "20t",
                 "nameTH": "มหาวิทยาลัยกรุงเทพ วิทยาเขตรังสิต ",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 36.1,
-                "PM25_aqi": 94,
-                "overall_aqi": 94,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 35.7,
+                "PM25_aqi": 93,
+                "overall_aqi": 93,
                 "stationType": "GROUND"
             }
         },
@@ -2183,8 +2183,8 @@
             "properties": {
                 "stationID": "120t",
                 "nameTH": "สนามกีฬากลางจังหวัดพัทลุง",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 6.6,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 6.8,
                 "PM25_aqi": 11,
                 "overall_aqi": 11,
                 "stationType": "GROUND"
@@ -2449,8 +2449,8 @@
             "properties": {
                 "stationID": "o63",
                 "nameTH": "ค่ายสุรสิงหนาท",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 20.2,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 19.9,
                 "PM25_aqi": 38,
                 "overall_aqi": 38,
                 "stationType": "MOBILE"
@@ -2468,10 +2468,10 @@
             "properties": {
                 "stationID": "26t",
                 "nameTH": "สำนักงานสิ่งแวดล้อมภาคที่8",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 32.2,
-                "PM25_aqi": 79,
-                "overall_aqi": 79,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 31.8,
+                "PM25_aqi": 77,
+                "overall_aqi": 77,
                 "stationType": "GROUND"
             }
         },
@@ -2943,8 +2943,8 @@
             "properties": {
                 "stationID": "85t",
                 "nameTH": "สนามกีฬากลางจังหวัดสุพรรณบุรี",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 24.8,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 25.0,
                 "PM25_aqi": 50,
                 "overall_aqi": 50,
                 "stationType": "GROUND"
@@ -3133,7 +3133,7 @@
             "properties": {
                 "stationID": "83t",
                 "nameTH": "ศูนย์แสดงและจำหน่ายสินค้า OTOP จังหวัดอุบลราชธานี",
-                "timestamp": "2026-12-03 22:00:00",
+                "timestamp": "2026-12-03 23:00:00",
                 "PM25_value": 5.4,
                 "PM25_aqi": 9,
                 "overall_aqi": 9,
@@ -3152,10 +3152,10 @@
             "properties": {
                 "stationID": "116t",
                 "nameTH": " สวนน้ำเฉลิมพระเกียรติ ",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 23.9,
-                "PM25_aqi": 47,
-                "overall_aqi": 47,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 24.0,
+                "PM25_aqi": 48,
+                "overall_aqi": 48,
                 "stationType": "GROUND"
             }
         },
@@ -3285,8 +3285,8 @@
             "properties": {
                 "stationID": "o31",
                 "nameTH": "สำนักงานเทศบาลตำบลเมืองนะ",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 11.1,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 11.2,
                 "PM25_aqi": 19,
                 "overall_aqi": 19,
                 "stationType": "MOBILE"
@@ -3304,10 +3304,10 @@
             "properties": {
                 "stationID": "o59",
                 "nameTH": "การไฟฟ้าส่วนภูมิภาค สาขา อำเภอฮอด",
-                "timestamp": "2026-12-03 22:00:00",
-                "PM25_value": 18.5,
-                "PM25_aqi": 34,
-                "overall_aqi": 34,
+                "timestamp": "2026-12-03 23:00:00",
+                "PM25_value": 18.9,
+                "PM25_aqi": 35,
+                "overall_aqi": 35,
                 "stationType": "MOBILE"
             }
         },
