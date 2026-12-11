@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-11 22:50:13",
+        "last_updated_thai": "2026-12-11 23:00:40",
         "latest_station_date": "2026-12-12"
     },
     "features": [
@@ -1519,9 +1519,9 @@
                 "stationID": "o10",
                 "nameTH": "เคหะชุมชนคลองจั่น",
                 "timestamp": "2026-12-12 05:00:00",
-                "PM25_value": 34.5,
-                "PM25_aqi": 88,
-                "overall_aqi": 88,
+                "PM25_value": 33.4,
+                "PM25_aqi": 84,
+                "overall_aqi": 84,
                 "stationType": "GROUND"
             }
         },
@@ -1917,8 +1917,8 @@
             "properties": {
                 "stationID": "41t",
                 "nameTH": "โครงการชลประทานนครสวรรค์",
-                "timestamp": "2026-12-12 04:00:00",
-                "PM25_value": 32.7,
+                "timestamp": "2026-12-12 05:00:00",
+                "PM25_value": 32.8,
                 "PM25_aqi": 81,
                 "overall_aqi": 81,
                 "stationType": "GROUND"
@@ -3381,9 +3381,9 @@
                 "stationID": "97t",
                 "nameTH": "สวนเพชบุระ",
                 "timestamp": "2026-12-12 02:00:00",
-                "PM25_value": 32.7,
-                "PM25_aqi": 81,
-                "overall_aqi": 81,
+                "PM25_value": 32.9,
+                "PM25_aqi": 82,
+                "overall_aqi": 82,
                 "stationType": "GROUND"
             }
         },
