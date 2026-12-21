@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-21 16:36:12",
+        "last_updated_thai": "2026-12-21 17:00:29",
         "latest_station_date": "2026-12-21"
     },
     "features": [
@@ -2354,10 +2354,10 @@
             "properties": {
                 "stationID": "28t",
                 "nameTH": "สำนักงานสาธารณสุขอำเภอปลวกแดง",
-                "timestamp": "2026-12-21 22:00:00",
-                "PM25_value": 9.4,
-                "PM25_aqi": 16,
-                "overall_aqi": 16,
+                "timestamp": "2026-12-21 23:00:00",
+                "PM25_value": 9.0,
+                "PM25_aqi": 15,
+                "overall_aqi": 15,
                 "stationType": "GROUND"
             }
         },
