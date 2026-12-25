@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-25 02:00:25",
+        "last_updated_thai": "2026-12-25 02:09:16",
         "latest_station_date": "2026-12-25"
     },
     "features": [
@@ -226,10 +226,10 @@
             "properties": {
                 "stationID": "bkp100t",
                 "nameTH": "สำนักงานเขตบึงกุ่ม",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.7,
-                "PM25_aqi": 77,
-                "overall_aqi": 77,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 31.2,
+                "PM25_aqi": 75,
+                "overall_aqi": 75,
                 "stationType": "BKK"
             }
         },
@@ -245,10 +245,10 @@
             "properties": {
                 "stationID": "bkp101t",
                 "nameTH": "สำนักงานเขตคลองสามวา",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 35.4,
-                "PM25_aqi": 92,
-                "overall_aqi": 92,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 35.0,
+                "PM25_aqi": 90,
+                "overall_aqi": 90,
                 "stationType": "BKK"
             }
         },
@@ -264,10 +264,10 @@
             "properties": {
                 "stationID": "bkp102t",
                 "nameTH": "สำนักงานเขตจอมทอง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.2,
-                "PM25_aqi": 83,
-                "overall_aqi": 83,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 32.3,
+                "PM25_aqi": 79,
+                "overall_aqi": 79,
                 "stationType": "BKK"
             }
         },
@@ -283,8 +283,8 @@
             "properties": {
                 "stationID": "bkp103t",
                 "nameTH": "สำนักงานเขตบางพลัด",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 40.8,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 40.7,
                 "PM25_aqi": 109,
                 "overall_aqi": 109,
                 "stationType": "BKK"
@@ -302,10 +302,10 @@
             "properties": {
                 "stationID": "bkp104t",
                 "nameTH": "สำนักงานเขตบางแค",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.3,
-                "PM25_aqi": 79,
-                "overall_aqi": 79,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 31.5,
+                "PM25_aqi": 76,
+                "overall_aqi": 76,
                 "stationType": "BKK"
             }
         },
@@ -322,9 +322,9 @@
                 "stationID": "bkp105t",
                 "nameTH": "สำนักงานเขตบางขุนเทียน",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 41.6,
-                "PM25_aqi": 112,
-                "overall_aqi": 112,
+                "PM25_value": 40.6,
+                "PM25_aqi": 109,
+                "overall_aqi": 109,
                 "stationType": "BKK"
             }
         },
@@ -341,9 +341,9 @@
                 "stationID": "bkp114t",
                 "nameTH": "สวนลุมพินี ถนนพระราม 4 แขวงวังใหม่ เขตปทุมวัน",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 27.8,
-                "PM25_aqi": 62,
-                "overall_aqi": 62,
+                "PM25_value": 27.2,
+                "PM25_aqi": 59,
+                "overall_aqi": 59,
                 "stationType": "BKK"
             }
         },
@@ -360,9 +360,9 @@
                 "stationID": "bkp115t",
                 "nameTH": "สวนวชิรเบญจทัศ ถนนกำแพงเพชร 3 แขวงลาดยาว เขตจตุจักร",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.7,
-                "PM25_aqi": 77,
-                "overall_aqi": 77,
+                "PM25_value": 31.3,
+                "PM25_aqi": 76,
+                "overall_aqi": 76,
                 "stationType": "BKK"
             }
         },
@@ -379,9 +379,9 @@
                 "stationID": "bkp116t",
                 "nameTH": "สวนจตุจักร ถนนพหลโยธิน แขวงจตุจักร เขตจตุจักร",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.4,
-                "PM25_aqi": 80,
-                "overall_aqi": 80,
+                "PM25_value": 31.8,
+                "PM25_aqi": 77,
+                "overall_aqi": 77,
                 "stationType": "BKK"
             }
         },
@@ -398,9 +398,9 @@
                 "stationID": "bkp117t",
                 "nameTH": "สวนหลวง ร.9 ถนนเฉลิมพระเกียรติ ร.9 แขวงหนองบอน เขตประเวศ",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 25.3,
-                "PM25_aqi": 52,
-                "overall_aqi": 52,
+                "PM25_value": 24.8,
+                "PM25_aqi": 50,
+                "overall_aqi": 50,
                 "stationType": "BKK"
             }
         },
@@ -417,7 +417,7 @@
                 "stationID": "bkp118t",
                 "nameTH": "สวน 60 พรรษาสมเด็จพระนางเจ้าพระบรมราชินีนาถ ถนนเคหะร่มเกล้า เขตลาดกระบัง",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.7,
+                "PM25_value": 31.6,
                 "PM25_aqi": 77,
                 "overall_aqi": 77,
                 "stationType": "BKK"
@@ -436,7 +436,7 @@
                 "stationID": "bkp119t",
                 "nameTH": "อุทยานเบญจสิริ",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.9,
+                "PM25_value": 32.0,
                 "PM25_aqi": 78,
                 "overall_aqi": 78,
                 "stationType": "BKK"
@@ -455,9 +455,9 @@
                 "stationID": "bkp120t",
                 "nameTH": "สวนรมณีย์ทุ่งสีกัน",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 38.7,
-                "PM25_aqi": 104,
-                "overall_aqi": 104,
+                "PM25_value": 38.3,
+                "PM25_aqi": 103,
+                "overall_aqi": 103,
                 "stationType": "BKK"
             }
         },
@@ -474,9 +474,9 @@
                 "stationID": "bkp121t",
                 "nameTH": "สวนธนบุรีรมย์",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.8,
-                "PM25_aqi": 85,
-                "overall_aqi": 85,
+                "PM25_value": 32.7,
+                "PM25_aqi": 81,
+                "overall_aqi": 81,
                 "stationType": "BKK"
             }
         },
@@ -493,9 +493,9 @@
                 "stationID": "bkp122t",
                 "nameTH": "สวนเบญจกิติ",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 29.5,
-                "PM25_aqi": 68,
-                "overall_aqi": 68,
+                "PM25_value": 29.0,
+                "PM25_aqi": 66,
+                "overall_aqi": 66,
                 "stationType": "BKK"
             }
         },
@@ -512,9 +512,9 @@
                 "stationID": "bkp123t",
                 "nameTH": "สวนสมเด็จพระนางเจ้าสิริกิติ์ฯ",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.0,
-                "PM25_aqi": 78,
-                "overall_aqi": 78,
+                "PM25_value": 31.6,
+                "PM25_aqi": 77,
+                "overall_aqi": 77,
                 "stationType": "BKK"
             }
         },
@@ -531,9 +531,9 @@
                 "stationID": "bkp124t",
                 "nameTH": "สวนเฉลิมพระเกียรติ 80 พรรษา",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 39.4,
-                "PM25_aqi": 106,
-                "overall_aqi": 106,
+                "PM25_value": 39.0,
+                "PM25_aqi": 105,
+                "overall_aqi": 105,
                 "stationType": "BKK"
             }
         },
@@ -550,9 +550,9 @@
                 "stationID": "bkp125t",
                 "nameTH": "สวนเสรีไทย",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.3,
-                "PM25_aqi": 79,
-                "overall_aqi": 79,
+                "PM25_value": 31.7,
+                "PM25_aqi": 77,
+                "overall_aqi": 77,
                 "stationType": "BKK"
             }
         },
@@ -569,9 +569,9 @@
                 "stationID": "bkp126t",
                 "nameTH": "สวนบางแคภิรมย์",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 34.9,
-                "PM25_aqi": 90,
-                "overall_aqi": 90,
+                "PM25_value": 34.2,
+                "PM25_aqi": 87,
+                "overall_aqi": 87,
                 "stationType": "BKK"
             }
         },
@@ -588,9 +588,9 @@
                 "stationID": "bkp127t",
                 "nameTH": "สวนทวีวนารมย์",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.2,
-                "PM25_aqi": 79,
-                "overall_aqi": 79,
+                "PM25_value": 31.4,
+                "PM25_aqi": 76,
+                "overall_aqi": 76,
                 "stationType": "BKK"
             }
         },
@@ -607,9 +607,9 @@
                 "stationID": "bkp128t",
                 "nameTH": "สวนพระนคร",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 28.6,
-                "PM25_aqi": 65,
-                "overall_aqi": 65,
+                "PM25_value": 28.3,
+                "PM25_aqi": 64,
+                "overall_aqi": 64,
                 "stationType": "BKK"
             }
         },
@@ -626,9 +626,9 @@
                 "stationID": "bkp129t",
                 "nameTH": "สวนหนองจอก",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.4,
-                "PM25_aqi": 80,
-                "overall_aqi": 80,
+                "PM25_value": 31.7,
+                "PM25_aqi": 77,
+                "overall_aqi": 77,
                 "stationType": "BKK"
             }
         },
@@ -645,9 +645,9 @@
                 "stationID": "bkp130t",
                 "nameTH": "สวนกีฬารามอินทรา",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 30.2,
-                "PM25_aqi": 71,
-                "overall_aqi": 71,
+                "PM25_value": 29.7,
+                "PM25_aqi": 69,
+                "overall_aqi": 69,
                 "stationType": "BKK"
             }
         },
@@ -664,9 +664,9 @@
                 "stationID": "bkp131t",
                 "nameTH": "สวนสาธารณะเฉลิมพระเกียรติ 6 รอบพระชนมพรรษา",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 30.7,
-                "PM25_aqi": 73,
-                "overall_aqi": 73,
+                "PM25_value": 29.8,
+                "PM25_aqi": 70,
+                "overall_aqi": 70,
                 "stationType": "BKK"
             }
         },
@@ -683,9 +683,9 @@
                 "stationID": "bkp133t",
                 "nameTH": "สวนหลวงพระราม 8",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 34.8,
-                "PM25_aqi": 89,
-                "overall_aqi": 89,
+                "PM25_value": 34.5,
+                "PM25_aqi": 88,
+                "overall_aqi": 88,
                 "stationType": "BKK"
             }
         },
@@ -701,10 +701,10 @@
             "properties": {
                 "stationID": "bkp56t",
                 "nameTH": "สำนักงานเขตดินแดง กรุงเทพฯ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 36.9,
-                "PM25_aqi": 98,
-                "overall_aqi": 98,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 36.7,
+                "PM25_aqi": 97,
+                "overall_aqi": 97,
                 "stationType": "BKK"
             }
         },
@@ -720,10 +720,10 @@
             "properties": {
                 "stationID": "bkp57t",
                 "nameTH": "สำนักงานเขตพระโขนง กรุงเทพฯ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 36.2,
-                "PM25_aqi": 95,
-                "overall_aqi": 95,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 35.8,
+                "PM25_aqi": 93,
+                "overall_aqi": 93,
                 "stationType": "BKK"
             }
         },
@@ -739,8 +739,8 @@
             "properties": {
                 "stationID": "bkp58t",
                 "nameTH": "สำนักงานเขตราษฎร์บูรณะ กรุงเทพฯ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 39.9,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 39.8,
                 "PM25_aqi": 107,
                 "overall_aqi": 107,
                 "stationType": "BKK"
@@ -758,8 +758,8 @@
             "properties": {
                 "stationID": "bkp59t",
                 "nameTH": "สำนักงานเขตราชเทวี กรุงเทพฯ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 34.3,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 34.2,
                 "PM25_aqi": 87,
                 "overall_aqi": 87,
                 "stationType": "BKK"
@@ -777,10 +777,10 @@
             "properties": {
                 "stationID": "bkp60t",
                 "nameTH": "ริมสวนหย่อมตรงข้ามสำนักงานเขตดุสิต",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.4,
-                "PM25_aqi": 76,
-                "overall_aqi": 76,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 30.5,
+                "PM25_aqi": 72,
+                "overall_aqi": 72,
                 "stationType": "BKK"
             }
         },
@@ -796,10 +796,10 @@
             "properties": {
                 "stationID": "bkp61t",
                 "nameTH": "สำนักงานคณะกรรมการพัฒนาเศรษฐกิจและสังคมแห่งชาติ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 45.5,
-                "PM25_aqi": 122,
-                "overall_aqi": 122,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 44.9,
+                "PM25_aqi": 120,
+                "overall_aqi": 120,
                 "stationType": "BKK"
             }
         },
@@ -815,10 +815,10 @@
             "properties": {
                 "stationID": "bkp62t",
                 "nameTH": "วงเวียนโอเดียน",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 36.0,
-                "PM25_aqi": 94,
-                "overall_aqi": 94,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 35.5,
+                "PM25_aqi": 92,
+                "overall_aqi": 92,
                 "stationType": "BKK"
             }
         },
@@ -834,8 +834,8 @@
             "properties": {
                 "stationID": "bkp63t",
                 "nameTH": "แฟลตทหารบก สามเสน",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 37.1,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 36.9,
                 "PM25_aqi": 98,
                 "overall_aqi": 98,
                 "stationType": "BKK"
@@ -853,10 +853,10 @@
             "properties": {
                 "stationID": "bkp64t",
                 "nameTH": "สำนักงานเขตวังทองหลาง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.9,
-                "PM25_aqi": 86,
-                "overall_aqi": 86,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 33.7,
+                "PM25_aqi": 85,
+                "overall_aqi": 85,
                 "stationType": "BKK"
             }
         },
@@ -872,10 +872,10 @@
             "properties": {
                 "stationID": "bkp65t",
                 "nameTH": "สามย่านมิตรทาวน์",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 48.9,
-                "PM25_aqi": 131,
-                "overall_aqi": 131,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 48.7,
+                "PM25_aqi": 130,
+                "overall_aqi": 130,
                 "stationType": "BKK"
             }
         },
@@ -891,10 +891,10 @@
             "properties": {
                 "stationID": "bkp66t",
                 "nameTH": "ลานบางรักเลิฟลี่ พลาซ่า",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 35.9,
-                "PM25_aqi": 94,
-                "overall_aqi": 94,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 35.8,
+                "PM25_aqi": 93,
+                "overall_aqi": 93,
                 "stationType": "BKK"
             }
         },
@@ -910,7 +910,7 @@
             "properties": {
                 "stationID": "bkp67t",
                 "nameTH": "สำนักงานเขตสาทร",
-                "timestamp": "2026-12-25 08:00:00",
+                "timestamp": "2026-12-25 09:00:00",
                 "PM25_value": 37.5,
                 "PM25_aqi": 100,
                 "overall_aqi": 100,
@@ -929,10 +929,10 @@
             "properties": {
                 "stationID": "bkp69t",
                 "nameTH": "ธนาคารกรุงศรีอยุธยา สำนักงานใหญ่",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 41.4,
-                "PM25_aqi": 111,
-                "overall_aqi": 111,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 40.7,
+                "PM25_aqi": 109,
+                "overall_aqi": 109,
                 "stationType": "BKK"
             }
         },
@@ -948,10 +948,10 @@
             "properties": {
                 "stationID": "bkp70t",
                 "nameTH": "ริมถนนซอยสุขุมวิท 63",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 26.9,
-                "PM25_aqi": 58,
-                "overall_aqi": 58,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 26.7,
+                "PM25_aqi": 57,
+                "overall_aqi": 57,
                 "stationType": "BKK"
             }
         },
@@ -967,10 +967,10 @@
             "properties": {
                 "stationID": "bkp71t",
                 "nameTH": "สำนักงานเขตสวนหลวง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 29.2,
-                "PM25_aqi": 67,
-                "overall_aqi": 67,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 28.5,
+                "PM25_aqi": 64,
+                "overall_aqi": 64,
                 "stationType": "BKK"
             }
         },
@@ -986,10 +986,10 @@
             "properties": {
                 "stationID": "bkp72t",
                 "nameTH": "บิ๊กซี ซุปเปอร์เซ็นเตอร์ บางนา",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.5,
-                "PM25_aqi": 76,
-                "overall_aqi": 76,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 32.4,
+                "PM25_aqi": 80,
+                "overall_aqi": 80,
                 "stationType": "BKK"
             }
         },
@@ -1006,9 +1006,9 @@
                 "stationID": "bkp73t",
                 "nameTH": "มหาวิทยาลัยเกษตรศาสตร์",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 39.4,
-                "PM25_aqi": 106,
-                "overall_aqi": 106,
+                "PM25_value": 38.4,
+                "PM25_aqi": 103,
+                "overall_aqi": 103,
                 "stationType": "BKK"
             }
         },
@@ -1024,10 +1024,10 @@
             "properties": {
                 "stationID": "bkp74t",
                 "nameTH": "สำนักงานเขตดอนเมือง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.9,
-                "PM25_aqi": 86,
-                "overall_aqi": 86,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 33.2,
+                "PM25_aqi": 83,
+                "overall_aqi": 83,
                 "stationType": "BKK"
             }
         },
@@ -1043,10 +1043,10 @@
             "properties": {
                 "stationID": "bkp75t",
                 "nameTH": "สำนักงานเขตสายไหม",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 35.0,
-                "PM25_aqi": 90,
-                "overall_aqi": 90,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 35.9,
+                "PM25_aqi": 94,
+                "overall_aqi": 94,
                 "stationType": "BKK"
             }
         },
@@ -1063,9 +1063,9 @@
                 "stationID": "bkp76t",
                 "nameTH": "สำนักงานเขตบางกะปิ",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 29.4,
-                "PM25_aqi": 68,
-                "overall_aqi": 68,
+                "PM25_value": 28.7,
+                "PM25_aqi": 65,
+                "overall_aqi": 65,
                 "stationType": "BKK"
             }
         },
@@ -1081,10 +1081,10 @@
             "properties": {
                 "stationID": "bkp77t",
                 "nameTH": "แยกสวนสยาม-รามอินทรา",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 30.1,
-                "PM25_aqi": 71,
-                "overall_aqi": 71,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 29.8,
+                "PM25_aqi": 70,
+                "overall_aqi": 70,
                 "stationType": "BKK"
             }
         },
@@ -1100,10 +1100,10 @@
             "properties": {
                 "stationID": "bkp78t",
                 "nameTH": "โรงพยาบาลลาดกระบัง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 35.7,
-                "PM25_aqi": 93,
-                "overall_aqi": 93,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 36.1,
+                "PM25_aqi": 94,
+                "overall_aqi": 94,
                 "stationType": "BKK"
             }
         },
@@ -1119,10 +1119,10 @@
             "properties": {
                 "stationID": "bkp79t",
                 "nameTH": "สวนเฉลิมพระเกียรติ ร.9",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 42.1,
-                "PM25_aqi": 113,
-                "overall_aqi": 113,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 41.2,
+                "PM25_aqi": 111,
+                "overall_aqi": 111,
                 "stationType": "BKK"
             }
         },
@@ -1138,10 +1138,10 @@
             "properties": {
                 "stationID": "bkp80t",
                 "nameTH": "สำนักงานเขตหนองจอก",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 32.2,
-                "PM25_aqi": 79,
-                "overall_aqi": 79,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 33.0,
+                "PM25_aqi": 82,
+                "overall_aqi": 82,
                 "stationType": "BKK"
             }
         },
@@ -1157,10 +1157,10 @@
             "properties": {
                 "stationID": "bkp81t",
                 "nameTH": "ซีคอน สแควร์",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 39.6,
-                "PM25_aqi": 106,
-                "overall_aqi": 106,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 40.5,
+                "PM25_aqi": 109,
+                "overall_aqi": 109,
                 "stationType": "BKK"
             }
         },
@@ -1176,7 +1176,7 @@
             "properties": {
                 "stationID": "bkp82t",
                 "nameTH": "แยกมไหศวรรย์",
-                "timestamp": "2026-12-25 08:00:00",
+                "timestamp": "2026-12-25 09:00:00",
                 "PM25_value": 39.7,
                 "PM25_aqi": 107,
                 "overall_aqi": 107,
@@ -1195,10 +1195,10 @@
             "properties": {
                 "stationID": "bkp83t",
                 "nameTH": "ห้องสมุดใต้สะพานสมเด็จพระเจ้าตากสิน",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 43.0,
-                "PM25_aqi": 115,
-                "overall_aqi": 115,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 42.4,
+                "PM25_aqi": 114,
+                "overall_aqi": 114,
                 "stationType": "BKK"
             }
         },
@@ -1214,10 +1214,10 @@
             "properties": {
                 "stationID": "bkp84t",
                 "nameTH": "สี่แยกท่าพระ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 39.9,
-                "PM25_aqi": 107,
-                "overall_aqi": 107,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 39.0,
+                "PM25_aqi": 105,
+                "overall_aqi": 105,
                 "stationType": "BKK"
             }
         },
@@ -1233,10 +1233,10 @@
             "properties": {
                 "stationID": "bkp85t",
                 "nameTH": "สถานีตำรวจรถไฟบางกอกน้อย",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.6,
-                "PM25_aqi": 85,
-                "overall_aqi": 85,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 33.2,
+                "PM25_aqi": 83,
+                "overall_aqi": 83,
                 "stationType": "BKK"
             }
         },
@@ -1252,10 +1252,10 @@
             "properties": {
                 "stationID": "bkp86t",
                 "nameTH": "ถนนพุทธมณฑลสาย 1 ตัดกับถนนบรมราชชนนี",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 37.8,
-                "PM25_aqi": 102,
-                "overall_aqi": 102,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 36.9,
+                "PM25_aqi": 98,
+                "overall_aqi": 98,
                 "stationType": "BKK"
             }
         },
@@ -1271,10 +1271,10 @@
             "properties": {
                 "stationID": "bkp87t",
                 "nameTH": "ตลาดธนบุรีสนามหลวง 2",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 37.8,
-                "PM25_aqi": 102,
-                "overall_aqi": 102,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 37.5,
+                "PM25_aqi": 100,
+                "overall_aqi": 100,
                 "stationType": "BKK"
             }
         },
@@ -1290,7 +1290,7 @@
             "properties": {
                 "stationID": "bkp88t",
                 "nameTH": "มหาวิทยาลัยสยาม",
-                "timestamp": "2026-12-25 08:00:00",
+                "timestamp": "2026-12-25 09:00:00",
                 "PM25_value": 42.9,
                 "PM25_aqi": 115,
                 "overall_aqi": 115,
@@ -1309,10 +1309,10 @@
             "properties": {
                 "stationID": "bkp89t",
                 "nameTH": "ริมถนนมาเจริญ เพชรเกษม 8, เขตหนองแขม",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 43.4,
-                "PM25_aqi": 116,
-                "overall_aqi": 116,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 42.5,
+                "PM25_aqi": 114,
+                "overall_aqi": 114,
                 "stationType": "BKK"
             }
         },
@@ -1328,10 +1328,10 @@
             "properties": {
                 "stationID": "bkp90t",
                 "nameTH": "ตลาดบางบอน 5",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 38.4,
-                "PM25_aqi": 103,
-                "overall_aqi": 103,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 37.6,
+                "PM25_aqi": 101,
+                "overall_aqi": 101,
                 "stationType": "BKK"
             }
         },
@@ -1347,10 +1347,10 @@
             "properties": {
                 "stationID": "bkp91t",
                 "nameTH": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.0,
-                "PM25_aqi": 82,
-                "overall_aqi": 82,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 31.2,
+                "PM25_aqi": 75,
+                "overall_aqi": 75,
                 "stationType": "BKK"
             }
         },
@@ -1366,8 +1366,8 @@
             "properties": {
                 "stationID": "bkp92t",
                 "nameTH": "สำนักงานเขตพระนคร",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 38.4,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 38.2,
                 "PM25_aqi": 103,
                 "overall_aqi": 103,
                 "stationType": "BKK"
@@ -1385,10 +1385,10 @@
             "properties": {
                 "stationID": "bkp93t",
                 "nameTH": "สำนักงานเขตห้วยขวาง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.3,
-                "PM25_aqi": 76,
-                "overall_aqi": 76,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 30.8,
+                "PM25_aqi": 74,
+                "overall_aqi": 74,
                 "stationType": "BKK"
             }
         },
@@ -1405,9 +1405,9 @@
                 "stationID": "bkp94t",
                 "nameTH": "สำนักงานเขตคลองเตย",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 36.0,
-                "PM25_aqi": 94,
-                "overall_aqi": 94,
+                "PM25_value": 35.1,
+                "PM25_aqi": 91,
+                "overall_aqi": 91,
                 "stationType": "BKK"
             }
         },
@@ -1423,10 +1423,10 @@
             "properties": {
                 "stationID": "bkp95t",
                 "nameTH": "สำนักงานเขตบางซื่อ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 41.2,
-                "PM25_aqi": 111,
-                "overall_aqi": 111,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 40.7,
+                "PM25_aqi": 109,
+                "overall_aqi": 109,
                 "stationType": "BKK"
             }
         },
@@ -1443,9 +1443,9 @@
                 "stationID": "bkp96t",
                 "nameTH": "สำนักงานเขตลาดพร้าว",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 34.7,
-                "PM25_aqi": 89,
-                "overall_aqi": 89,
+                "PM25_value": 34.0,
+                "PM25_aqi": 86,
+                "overall_aqi": 86,
                 "stationType": "BKK"
             }
         },
@@ -1462,9 +1462,9 @@
                 "stationID": "bkp97t",
                 "nameTH": "สำนักงานเขตหลักสี่",
                 "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 43.9,
-                "PM25_aqi": 118,
-                "overall_aqi": 118,
+                "PM25_value": 42.8,
+                "PM25_aqi": 115,
+                "overall_aqi": 115,
                 "stationType": "BKK"
             }
         },
@@ -1480,7 +1480,7 @@
             "properties": {
                 "stationID": "bkp98t",
                 "nameTH": "สำนักงานเขตบางเขน",
-                "timestamp": "2026-12-25 08:00:00",
+                "timestamp": "2026-12-25 09:00:00",
                 "PM25_value": 41.7,
                 "PM25_aqi": 112,
                 "overall_aqi": 112,
@@ -1499,10 +1499,10 @@
             "properties": {
                 "stationID": "bkp99t",
                 "nameTH": "สำนักงานเขตสะพานสูง",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 27.8,
-                "PM25_aqi": 62,
-                "overall_aqi": 62,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 27.3,
+                "PM25_aqi": 60,
+                "overall_aqi": 60,
                 "stationType": "BKK"
             }
         },
@@ -1537,8 +1537,8 @@
             "properties": {
                 "stationID": "o67",
                 "nameTH": "สถานีอุตุนิยมวิทยา จ.กาญจนบุรี",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 33.6,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 33.7,
                 "PM25_aqi": 85,
                 "overall_aqi": 85,
                 "stationType": "GROUND"
@@ -1575,10 +1575,10 @@
             "properties": {
                 "stationID": "94t",
                 "nameTH": "ลานอนุรักษ์วัฒนธรรมไทยสิริจิตอุทยาน",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 29.1,
-                "PM25_aqi": 67,
-                "overall_aqi": 67,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 29.4,
+                "PM25_aqi": 68,
+                "overall_aqi": 68,
                 "stationType": "GROUND"
             }
         },
@@ -1670,10 +1670,10 @@
             "properties": {
                 "stationID": "o61",
                 "nameTH": "สนามกีฬาเทศบาลแหลมฉบัง ",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 27.2,
-                "PM25_aqi": 59,
-                "overall_aqi": 59,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 27.3,
+                "PM25_aqi": 60,
+                "overall_aqi": 60,
                 "stationType": "GROUND"
             }
         },
@@ -1822,8 +1822,8 @@
             "properties": {
                 "stationID": "o69",
                 "nameTH": "อ่างเก็บน้ำประปา",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 76.1,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 76.2,
                 "PM25_aqi": 202,
                 "overall_aqi": 202,
                 "stationType": "GROUND"
@@ -2487,10 +2487,10 @@
             "properties": {
                 "stationID": "99t",
                 "nameTH": "สถานีอุตุนิยมวิทยาลพบุรี",
-                "timestamp": "2026-12-25 08:00:00",
-                "PM25_value": 31.9,
-                "PM25_aqi": 78,
-                "overall_aqi": 78,
+                "timestamp": "2026-12-25 09:00:00",
+                "PM25_value": 30.8,
+                "PM25_aqi": 74,
+                "overall_aqi": 74,
                 "stationType": "GROUND"
             }
         },
