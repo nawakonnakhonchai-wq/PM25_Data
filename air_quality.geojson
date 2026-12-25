@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-25 22:27:34",
+        "last_updated_thai": "2026-12-25 23:00:25",
         "latest_station_date": "2026-12-26"
     },
     "features": [
@@ -37,7 +37,7 @@
                 "stationID": "02t",
                 "nameTH": "มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 29.0,
+                "PM25_value": 28.9,
                 "PM25_aqi": 66,
                 "overall_aqi": 66,
                 "stationType": "GROUND"
@@ -74,10 +74,10 @@
             "properties": {
                 "stationID": "05t",
                 "nameTH": "กรมอุตุนิยมวิทยาบางนา",
-                "timestamp": "2026-12-25 17:00:00",
-                "PM25_value": 33.2,
-                "PM25_aqi": 83,
-                "overall_aqi": 83,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 29.0,
+                "PM25_aqi": 66,
+                "overall_aqi": 66,
                 "stationType": "GROUND"
             }
         },
@@ -151,9 +151,9 @@
                 "stationID": "53t",
                 "nameTH": "สถานีตำรวจนครบาลโชคชัย ",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 32.5,
-                "PM25_aqi": 80,
-                "overall_aqi": 80,
+                "PM25_value": 32.6,
+                "PM25_aqi": 81,
+                "overall_aqi": 81,
                 "stationType": "GROUND"
             }
         },
@@ -169,10 +169,10 @@
             "properties": {
                 "stationID": "54t",
                 "nameTH": "การเคหะชุมชนดินแดง ",
-                "timestamp": "2026-12-25 17:00:00",
-                "PM25_value": 37.9,
-                "PM25_aqi": 102,
-                "overall_aqi": 102,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 33.9,
+                "PM25_aqi": 86,
+                "overall_aqi": 86,
                 "stationType": "GROUND"
             }
         },
@@ -208,7 +208,7 @@
                 "stationID": "61t",
                 "nameTH": "โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี) ",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 25.8,
+                "PM25_value": 25.9,
                 "PM25_aqi": 54,
                 "overall_aqi": 54,
                 "stationType": "GROUND"
@@ -1651,10 +1651,10 @@
             "properties": {
                 "stationID": "33t",
                 "nameTH": "โรงพยาบาลส่งเสริมสุขภาพตำบลบ้านเขาหิน",
-                "timestamp": "2026-12-26 04:00:00",
-                "PM25_value": 22.7,
-                "PM25_aqi": 44,
-                "overall_aqi": 44,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 21.3,
+                "PM25_aqi": 41,
+                "overall_aqi": 41,
                 "stationType": "GROUND"
             }
         },
@@ -1728,9 +1728,9 @@
                 "stationID": "118t",
                 "nameTH": "สนามกีฬา จ.ชุมพร",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 24.8,
-                "PM25_aqi": 50,
-                "overall_aqi": 50,
+                "PM25_value": 16.0,
+                "PM25_aqi": 28,
+                "overall_aqi": 28,
                 "stationType": "GROUND"
             }
         },
@@ -1784,10 +1784,10 @@
             "properties": {
                 "stationID": "76t",
                 "nameTH": "ศูนย์การศึกษานอกโรงเรียน",
-                "timestamp": "2026-12-25 21:00:00",
-                "PM25_value": 29.0,
-                "PM25_aqi": 66,
-                "overall_aqi": 66,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 29.2,
+                "PM25_aqi": 67,
+                "overall_aqi": 67,
                 "stationType": "GROUND"
             }
         },
@@ -1898,8 +1898,8 @@
             "properties": {
                 "stationID": "41t",
                 "nameTH": "โครงการชลประทานนครสวรรค์",
-                "timestamp": "2026-12-25 21:00:00",
-                "PM25_value": 27.8,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 27.9,
                 "PM25_aqi": 62,
                 "overall_aqi": 62,
                 "stationType": "GROUND"
@@ -2146,7 +2146,7 @@
                 "stationID": "70t",
                 "nameTH": "สนามกีฬาจังหวัดพะเยา",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 28.5,
+                "PM25_value": 28.4,
                 "PM25_aqi": 64,
                 "overall_aqi": 64,
                 "stationType": "GROUND"
@@ -2506,10 +2506,10 @@
             "properties": {
                 "stationID": "37t",
                 "nameTH": "สถานีอุตุนิยมวิทยาลำปาง",
-                "timestamp": "2026-12-25 21:00:00",
-                "PM25_value": 28.0,
-                "PM25_aqi": 62,
-                "overall_aqi": 62,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 28.5,
+                "PM25_aqi": 64,
+                "overall_aqi": 64,
                 "stationType": "GROUND"
             }
         },
@@ -2525,10 +2525,10 @@
             "properties": {
                 "stationID": "38t",
                 "nameTH": "โรงพยาบาลส่งเสริมสุขภาพตำบลบ้านสบป้าด ",
-                "timestamp": "2026-12-26 04:00:00",
-                "PM25_value": 27.5,
-                "PM25_aqi": 60,
-                "overall_aqi": 60,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 27.6,
+                "PM25_aqi": 61,
+                "overall_aqi": 61,
                 "stationType": "GROUND"
             }
         },
@@ -2544,10 +2544,10 @@
             "properties": {
                 "stationID": "39t",
                 "nameTH": "โรงพยาบาลส่งเสริมสุขภาพตำบลท่าสี ",
-                "timestamp": "2026-12-25 21:00:00",
-                "PM25_value": 26.7,
-                "PM25_aqi": 57,
-                "overall_aqi": 57,
+                "timestamp": "2026-12-26 05:00:00",
+                "PM25_value": 27.2,
+                "PM25_aqi": 59,
+                "overall_aqi": 59,
                 "stationType": "GROUND"
             }
         },
@@ -2583,9 +2583,9 @@
                 "stationID": "68t",
                 "nameTH": "อุตุนิยมวิทยาลำพูน",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 29.5,
-                "PM25_aqi": 68,
-                "overall_aqi": 68,
+                "PM25_value": 28.8,
+                "PM25_aqi": 66,
+                "overall_aqi": 66,
                 "stationType": "GROUND"
             }
         },
@@ -3077,9 +3077,9 @@
                 "stationID": "92t",
                 "nameTH": "สวนมหามงคลเฉลิมพระชนมพรรษา 6 รอบ 5 ธันวาคม 2552 อุตรดิตถ์",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 28.2,
-                "PM25_aqi": 63,
-                "overall_aqi": 63,
+                "PM25_value": 28.0,
+                "PM25_aqi": 62,
+                "overall_aqi": 62,
                 "stationType": "GROUND"
             }
         },
@@ -3096,9 +3096,9 @@
                 "stationID": "98t",
                 "nameTH": "สถานีสวนเฉลิมพระเกียรติพระบาทสมเด็จพระเจ้าอยู่หัว เฉลิมพระชนมพรรษา 80 พรรษา",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 30.0,
-                "PM25_aqi": 70,
-                "overall_aqi": 70,
+                "PM25_value": 28.6,
+                "PM25_aqi": 65,
+                "overall_aqi": 65,
                 "stationType": "GROUND"
             }
         },
@@ -3381,7 +3381,7 @@
                 "stationID": "69t",
                 "nameTH": "อุตุนิยมวิทยาจังหวัดแพร่",
                 "timestamp": "2026-12-26 05:00:00",
-                "PM25_value": 28.4,
+                "PM25_value": 28.3,
                 "PM25_aqi": 64,
                 "overall_aqi": 64,
                 "stationType": "GROUND"
