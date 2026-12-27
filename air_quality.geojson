@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-27 19:24:59",
+        "last_updated_thai": "2026-12-27 20:00:39",
         "latest_station_date": "2026-12-28"
     },
     "features": [
@@ -3304,7 +3304,7 @@
             "properties": {
                 "stationID": "o75",
                 "nameTH": "โรงพยาบาลเทพรัตนเวชชานุกูล เฉลิมพระเกียรติ 60 พรรษา (โรงพยาบาลแม่แจ่ม)",
-                "timestamp": "2026-12-28 01:00:00",
+                "timestamp": "2026-12-28 02:00:00",
                 "PM25_value": 37.2,
                 "PM25_aqi": 99,
                 "overall_aqi": 99,
