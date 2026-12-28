@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2026-12-28 04:43:24",
+        "last_updated_thai": "2026-12-28 05:00:29",
         "latest_station_date": "2026-12-28"
     },
     "features": [
@@ -112,10 +112,10 @@
             "properties": {
                 "stationID": "50t",
                 "nameTH": "โรงพยาบาลจุฬาลงกรณ์",
-                "timestamp": "2026-12-28 10:00:00",
-                "PM25_value": 28.5,
-                "PM25_aqi": 64,
-                "overall_aqi": 64,
+                "timestamp": "2026-12-28 11:00:00",
+                "PM25_value": 29.1,
+                "PM25_aqi": 67,
+                "overall_aqi": 67,
                 "stationType": "GROUND"
             }
         },
