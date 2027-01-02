@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "last_updated_thai": "2027-01-02 07:28:41",
+        "last_updated_thai": "2027-01-02 08:00:39",
         "latest_station_date": "2027-01-02"
     },
     "features": [
@@ -1728,8 +1728,8 @@
                 "stationID": "118t",
                 "nameTH": "สนามกีฬา จ.ชุมพร",
                 "timestamp": "2027-01-02 14:00:00",
-                "PM25_value": 12.3,
-                "PM25_aqi": 21,
+                "PM25_value": 11.2,
+                "PM25_aqi": 19,
                 "overall_aqi": 40,
                 "stationType": "GROUND"
             }
@@ -1747,7 +1747,7 @@
                 "stationID": "93t",
                 "nameTH": "วิทยาลัยสารพัดช่างตรัง",
                 "timestamp": "2027-01-02 14:00:00",
-                "PM25_value": 9.6,
+                "PM25_value": 9.4,
                 "PM25_aqi": 16,
                 "overall_aqi": 16,
                 "stationType": "GROUND"
@@ -1784,10 +1784,10 @@
             "properties": {
                 "stationID": "76t",
                 "nameTH": "ศูนย์การศึกษานอกโรงเรียน",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 38.0,
-                "PM25_aqi": 102,
-                "overall_aqi": 102,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 36.9,
+                "PM25_aqi": 98,
+                "overall_aqi": 98,
                 "stationType": "GROUND"
             }
         },
@@ -1898,10 +1898,10 @@
             "properties": {
                 "stationID": "41t",
                 "nameTH": "โครงการชลประทานนครสวรรค์",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 36.4,
-                "PM25_aqi": 96,
-                "overall_aqi": 96,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 35.4,
+                "PM25_aqi": 92,
+                "overall_aqi": 92,
                 "stationType": "GROUND"
             }
         },
@@ -1955,8 +1955,8 @@
             "properties": {
                 "stationID": "62t",
                 "nameTH": "ศาลากลางจังหวัดนราธิวาส ",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 10.4,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 10.3,
                 "PM25_aqi": 17,
                 "overall_aqi": 17,
                 "stationType": "GROUND"
@@ -2184,8 +2184,8 @@
                 "stationID": "120t",
                 "nameTH": "สนามกีฬากลางจังหวัดพัทลุง",
                 "timestamp": "2027-01-02 14:00:00",
-                "PM25_value": 9.2,
-                "PM25_aqi": 15,
+                "PM25_value": 9.4,
+                "PM25_aqi": 16,
                 "overall_aqi": 16,
                 "stationType": "GROUND"
             }
@@ -2240,8 +2240,8 @@
             "properties": {
                 "stationID": "43t",
                 "nameTH": "ศูนย์บริการสาธารณสุขเทศบาลภูเก็ต",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 10.8,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 10.7,
                 "PM25_aqi": 18,
                 "overall_aqi": 18,
                 "stationType": "GROUND"
@@ -2297,8 +2297,8 @@
             "properties": {
                 "stationID": "63t",
                 "nameTH": "สนามโรงพิธีช้างเผือก ",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 10.1,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 10.0,
                 "PM25_aqi": 17,
                 "overall_aqi": 17,
                 "stationType": "GROUND"
@@ -2677,10 +2677,10 @@
             "properties": {
                 "stationID": "44t",
                 "nameTH": "เทศบาลนครหาดใหญ่ ",
-                "timestamp": "2027-01-02 12:00:00",
-                "PM25_value": 11.1,
-                "PM25_aqi": 19,
-                "overall_aqi": 19,
+                "timestamp": "2027-01-02 14:00:00",
+                "PM25_value": 11.0,
+                "PM25_aqi": 18,
+                "overall_aqi": 18,
                 "stationType": "GROUND"
             }
         },
